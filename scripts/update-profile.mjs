@@ -12,7 +12,7 @@ const FONT_CANDIDATES = [
   resolve(ASSETS_DIR, 'newsreader-400-italic.woff2'),
 ]
 
-// Cohesive Miku Sea-Teal palette (Dark on #0d1117, Light on #ffffff)
+// Emerald-green 3D contribution & language palette (Dark on #0d1117, Light on #ffffff)
 const THEMES = {
   light: {
     ink: '#1f2328',
@@ -21,16 +21,15 @@ const THEMES = {
     hairline: '#d8dee4',
     ruleBright: '#14b8ae',
     ruleMid: '#0a5954',
-    langBright: '#14b8ae',
-    langDim: '#0a5954',
+    langGrad: ['#40c463', '#2ea043', '#216e39'],
     shadow: 'rgba(20, 28, 36, 0.07)',
     slab: { top: '#f6f8fa', left: '#eaeef2', right: '#dce3ea', edge: '#d1d9e0' },
     levels: [
       { top: ['#edf1f5', '#edf1f5'], left: ['#dfe5ec', '#dfe5ec'], right: ['#d1d9e2', '#d1d9e2'] },
-      { top: ['#a4e3dd', '#7ed4cb'], left: ['#86d1ca', '#65bdb4'], right: ['#6abdb5', '#4fa79e'] },
-      { top: ['#52c1b8', '#2da69d'], left: ['#3da8a0', '#218b83'], right: ['#2d8e87', '#18726b'] },
-      { top: ['#1c988f', '#10766e'], left: ['#147f77', '#0b6059'], right: ['#0e6660', '#084c47'] },
-      { top: ['#0f8a82', '#085953'], left: ['#0a6f68', '#064641'], right: ['#075650', '#043632'] },
+      { top: ['#9be9a8', '#7ad98c'], left: ['#7fd88f', '#5ec472'], right: ['#63c375', '#47ab5b'] },
+      { top: ['#4ac767', '#32ad50'], left: ['#39b055', '#248f3e'], right: ['#2a9443', '#1a7330'] },
+      { top: ['#2ea043', '#1e8232'], left: ['#248536', '#166826'], right: ['#1b6c2b', '#10521d'] },
+      { top: ['#216e39', '#155228'], left: ['#19592d', '#0f3f1e'], right: ['#124522', '#0a2e15'] },
     ],
   },
   dark: {
@@ -40,16 +39,15 @@ const THEMES = {
     hairline: '#21262d',
     ruleBright: '#8cf7ee',
     ruleMid: '#236e69',
-    langBright: '#8cf7ee',
-    langDim: '#26827c',
+    langGrad: ['#6ee787', '#2ea043', '#196c2e'],
     shadow: 'rgba(0, 0, 0, 0.34)',
     slab: { top: '#161b22', left: '#11161d', right: '#0c1016', edge: '#262d38' },
     levels: [
       { top: ['#222a35', '#222a35'], left: ['#192029', '#192029'], right: ['#131820', '#131820'] },
-      { top: ['#257571', '#184f4c'], left: ['#1c5c59', '#123e3c'], right: ['#144745', '#0d2f2d'] },
-      { top: ['#34aba3', '#217570'], left: ['#288c85', '#195c58'], right: ['#1e706a', '#124744'] },
-      { top: ['#45d6cc', '#29968f'], left: ['#34b5ac', '#207a74'], right: ['#27918a', '#17615c'] },
-      { top: ['#8cf7ee', '#45c7be'], left: ['#5ce1d6', '#33a39b'], right: ['#3ec2b7', '#24827b'] },
+      { top: ['#1f6f3c', '#17592f'], left: ['#195b31', '#113f22'], right: ['#134625', '#0c2f19'] },
+      { top: ['#2ea043', '#228135'], left: ['#258538', '#175925'], right: ['#1c6a2c', '#10411a'] },
+      { top: ['#46cf62', '#2ea043'], left: ['#36b350', '#1e7330'], right: ['#278f3d', '#155422'] },
+      { top: ['#7ee787', '#46cf62'], left: ['#56d364', '#268c3a'], right: ['#39b54a', '#196628'] },
     ],
   },
 }
@@ -358,13 +356,9 @@ function buildPillarGradientDefs(mode, levels) {
   const defs = []
   levels.forEach((pal, level) => {
     for (const face of ['top', 'left', 'right']) {
-      const [bright, dim] = pal[face]
-      const animated = level > 0 && bright !== dim
-      const animTag = animated
-        ? `<animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/>`
-        : ''
+      const [topColor, bottomColor] = pal[face]
       defs.push(
-        `<linearGradient id="p-${mode}-${level}-${face}" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="${bright}"/><stop offset="50%" stop-color="${dim}"/><stop offset="100%" stop-color="${bright}"/>${animTag}</linearGradient>`,
+        `<linearGradient id="p-${mode}-${level}-${face}" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="${topColor}"/><stop offset="100%" stop-color="${bottomColor}"/></linearGradient>`,
       )
     }
   })
@@ -385,8 +379,9 @@ function buildLanguageChart(mode, languages, t) {
   const colPitch = 48
   const startX = 8
   const baseW = 236
-  const opacities = [1, 0.8, 0.64, 0.52, 0.42]
+  const opacities = [1, 0.82, 0.66, 0.54, 0.44]
   const maxPct = Math.max(...languages.map(l => l.pct), 1)
+  const [gTop, gMid, gBottom] = t.langGrad
 
   const defs = `
     <clipPath id="lang-clip-${mode}">
@@ -397,11 +392,10 @@ function buildLanguageChart(mode, languages, t) {
       <stop offset="78%" stop-color="${t.hairline}" stop-opacity="0.55" />
       <stop offset="100%" stop-color="${t.hairline}" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="lang-fade-${mode}" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
-      <stop offset="0%" stop-color="${t.langBright}" />
-      <stop offset="50%" stop-color="${t.langDim}" />
-      <stop offset="100%" stop-color="${t.langBright}" />
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 120" to="0 0" dur="3.0s" repeatCount="indefinite" />
+    <linearGradient id="lang-grad-${mode}" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="${gTop}" />
+      <stop offset="55%" stop-color="${gMid}" />
+      <stop offset="100%" stop-color="${gBottom}" />
     </linearGradient>`
 
   const cols = []
@@ -412,11 +406,11 @@ function buildLanguageChart(mode, languages, t) {
     const cx = x + colW / 2
     const h = Math.max(10, Math.pow(lang.pct / maxPct, 0.72) * maxH)
     const topY = baseY - h
-    const opacity = opacities[idx] ?? 0.42
+    const opacity = opacities[idx] ?? 0.44
     const begin = (idx * 0.06).toFixed(2)
 
     cols.push(
-      `<rect x="${x}" y="${topY.toFixed(1)}" width="${colW}" height="${h.toFixed(1)}" rx="2" fill="url(#lang-fade-${mode})" fill-opacity="${opacity}">
+      `<rect x="${x}" y="${topY.toFixed(1)}" width="${colW}" height="${h.toFixed(1)}" rx="2" fill="url(#lang-grad-${mode})" fill-opacity="${opacity}">
         <animate attributeName="y" from="${baseY}" to="${topY.toFixed(1)}" dur="0.75s" begin="${begin}s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
         <animate attributeName="height" from="0" to="${h.toFixed(1)}" dur="0.75s" begin="${begin}s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>`,
