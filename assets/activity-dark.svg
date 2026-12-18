@@ -5,21 +5,21 @@
       <stop offset="70%" stop-color="#21262d" stop-opacity="0.45" />
       <stop offset="100%" stop-color="#21262d" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="p-dark-0-top" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#222a35"/><stop offset="50%" stop-color="#222a35"/><stop offset="100%" stop-color="#222a35"/></linearGradient>
-    <linearGradient id="p-dark-0-left" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#192029"/><stop offset="50%" stop-color="#192029"/><stop offset="100%" stop-color="#192029"/></linearGradient>
-    <linearGradient id="p-dark-0-right" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#131820"/><stop offset="50%" stop-color="#131820"/><stop offset="100%" stop-color="#131820"/></linearGradient>
-    <linearGradient id="p-dark-1-top" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#257571"/><stop offset="50%" stop-color="#184f4c"/><stop offset="100%" stop-color="#257571"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-1-left" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#1c5c59"/><stop offset="50%" stop-color="#123e3c"/><stop offset="100%" stop-color="#1c5c59"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-1-right" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#144745"/><stop offset="50%" stop-color="#0d2f2d"/><stop offset="100%" stop-color="#144745"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-2-top" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#34aba3"/><stop offset="50%" stop-color="#217570"/><stop offset="100%" stop-color="#34aba3"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-2-left" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#288c85"/><stop offset="50%" stop-color="#195c58"/><stop offset="100%" stop-color="#288c85"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-2-right" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#1e706a"/><stop offset="50%" stop-color="#124744"/><stop offset="100%" stop-color="#1e706a"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-3-top" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#45d6cc"/><stop offset="50%" stop-color="#29968f"/><stop offset="100%" stop-color="#45d6cc"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-3-left" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#34b5ac"/><stop offset="50%" stop-color="#207a74"/><stop offset="100%" stop-color="#34b5ac"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-3-right" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#27918a"/><stop offset="50%" stop-color="#17615c"/><stop offset="100%" stop-color="#27918a"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-4-top" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#8cf7ee"/><stop offset="50%" stop-color="#45c7be"/><stop offset="100%" stop-color="#8cf7ee"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-4-left" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#5ce1d6"/><stop offset="50%" stop-color="#33a39b"/><stop offset="100%" stop-color="#5ce1d6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
-    <linearGradient id="p-dark-4-right" x1="0" y1="0" x2="360" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat"><stop offset="0%" stop-color="#3ec2b7"/><stop offset="50%" stop-color="#24827b"/><stop offset="100%" stop-color="#3ec2b7"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="360 120" dur="4.2s" repeatCount="indefinite"/></linearGradient>
+    <linearGradient id="p-dark-0-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#222a35"/><stop offset="100%" stop-color="#222a35"/></linearGradient>
+    <linearGradient id="p-dark-0-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#192029"/><stop offset="100%" stop-color="#192029"/></linearGradient>
+    <linearGradient id="p-dark-0-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#131820"/><stop offset="100%" stop-color="#131820"/></linearGradient>
+    <linearGradient id="p-dark-1-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1f6f3c"/><stop offset="100%" stop-color="#17592f"/></linearGradient>
+    <linearGradient id="p-dark-1-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#195b31"/><stop offset="100%" stop-color="#113f22"/></linearGradient>
+    <linearGradient id="p-dark-1-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#134625"/><stop offset="100%" stop-color="#0c2f19"/></linearGradient>
+    <linearGradient id="p-dark-2-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2ea043"/><stop offset="100%" stop-color="#228135"/></linearGradient>
+    <linearGradient id="p-dark-2-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#258538"/><stop offset="100%" stop-color="#175925"/></linearGradient>
+    <linearGradient id="p-dark-2-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1c6a2c"/><stop offset="100%" stop-color="#10411a"/></linearGradient>
+    <linearGradient id="p-dark-3-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#46cf62"/><stop offset="100%" stop-color="#2ea043"/></linearGradient>
+    <linearGradient id="p-dark-3-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#36b350"/><stop offset="100%" stop-color="#1e7330"/></linearGradient>
+    <linearGradient id="p-dark-3-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#278f3d"/><stop offset="100%" stop-color="#155422"/></linearGradient>
+    <linearGradient id="p-dark-4-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7ee787"/><stop offset="100%" stop-color="#46cf62"/></linearGradient>
+    <linearGradient id="p-dark-4-left" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#56d364"/><stop offset="100%" stop-color="#268c3a"/></linearGradient>
+    <linearGradient id="p-dark-4-right" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#39b54a"/><stop offset="100%" stop-color="#196628"/></linearGradient>
     
     <clipPath id="lang-clip-dark">
       <rect x="0" y="416" width="236" height="118" />
@@ -29,11 +29,10 @@
       <stop offset="78%" stop-color="#21262d" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#21262d" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="lang-fade-dark" x1="0" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
-      <stop offset="0%" stop-color="#8cf7ee" />
-      <stop offset="50%" stop-color="#26827c" />
-      <stop offset="100%" stop-color="#8cf7ee" />
-      <animateTransform attributeName="gradientTransform" type="translate" from="0 120" to="0 0" dur="3.0s" repeatCount="indefinite" />
+    <linearGradient id="lang-grad-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6ee787" />
+      <stop offset="55%" stop-color="#2ea043" />
+      <stop offset="100%" stop-color="#196c2e" />
     </linearGradient>
   </defs>
 
@@ -450,37 +449,37 @@
   <g>
     <text x="0" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#9198a1">Languages</text>
     <g clip-path="url(#lang-clip-dark)">
-      <rect x="8" y="446.0" width="22" height="88.0" rx="2" fill="url(#lang-fade-dark)" fill-opacity="1">
+      <rect x="8" y="446.0" width="22" height="88.0" rx="2" fill="url(#lang-grad-dark)" fill-opacity="1">
         <animate attributeName="y" from="534" to="446.0" dur="0.75s" begin="0.00s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
         <animate attributeName="height" from="0" to="88.0" dur="0.75s" begin="0.00s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>
-      <rect x="56" y="510.3" width="22" height="23.7" rx="2" fill="url(#lang-fade-dark)" fill-opacity="0.8">
-        <animate attributeName="y" from="534" to="510.3" dur="0.75s" begin="0.06s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
-        <animate attributeName="height" from="0" to="23.7" dur="0.75s" begin="0.06s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
+      <rect x="56" y="510.2" width="22" height="23.8" rx="2" fill="url(#lang-grad-dark)" fill-opacity="0.82">
+        <animate attributeName="y" from="534" to="510.2" dur="0.75s" begin="0.06s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
+        <animate attributeName="height" from="0" to="23.8" dur="0.75s" begin="0.06s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>
-      <rect x="104" y="517.3" width="22" height="16.7" rx="2" fill="url(#lang-fade-dark)" fill-opacity="0.64">
+      <rect x="104" y="517.3" width="22" height="16.7" rx="2" fill="url(#lang-grad-dark)" fill-opacity="0.66">
         <animate attributeName="y" from="534" to="517.3" dur="0.75s" begin="0.12s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
         <animate attributeName="height" from="0" to="16.7" dur="0.75s" begin="0.12s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>
-      <rect x="152" y="521.3" width="22" height="12.7" rx="2" fill="url(#lang-fade-dark)" fill-opacity="0.52">
+      <rect x="152" y="521.3" width="22" height="12.7" rx="2" fill="url(#lang-grad-dark)" fill-opacity="0.54">
         <animate attributeName="y" from="534" to="521.3" dur="0.75s" begin="0.18s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
         <animate attributeName="height" from="0" to="12.7" dur="0.75s" begin="0.18s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>
-      <rect x="200" y="524.0" width="22" height="10.0" rx="2" fill="url(#lang-fade-dark)" fill-opacity="0.42">
+      <rect x="200" y="524.0" width="22" height="10.0" rx="2" fill="url(#lang-grad-dark)" fill-opacity="0.44">
         <animate attributeName="y" from="534" to="524.0" dur="0.75s" begin="0.24s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
         <animate attributeName="height" from="0" to="10.0" dur="0.75s" begin="0.24s" calcMode="spline" keyTimes="0;1" keySplines="0.22 1 0.36 1" fill="freeze" />
       </rect>
     </g>
     <rect x="0" y="534" width="236" height="1" fill="url(#lang-base-dark)" />
-    <text x="19" y="439.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">70.5%</text>
+    <text x="19" y="439.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">69.9%</text>
     <text x="19" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#9198a1">Java</text>
-    <text x="67" y="503.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">11.4%</text>
+    <text x="67" y="503.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">11.3%</text>
     <text x="67" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#9198a1">C++</text>
     <text x="115" y="510.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">7.0%</text>
     <text x="115" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#9198a1">TS</text>
-    <text x="163" y="514.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">4.8%</text>
+    <text x="163" y="514.3" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">4.7%</text>
     <text x="163" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#9198a1">Vue</text>
-    <text x="211" y="517.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">3.3%</text>
+    <text x="211" y="517.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#7d8590">3.2%</text>
     <text x="211" y="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" fill="#9198a1">C</text>
   </g>
 </svg>
