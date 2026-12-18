@@ -13,9 +13,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-  <img alt="GitHub contribution statistics and bi-weekly activity curve" src="./assets/activity-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg?v=2" />
+  <img alt="GitHub contribution landscape and language breakdown" src="./assets/activity-light.svg?v=2" width="100%" />
 </picture>
 
 ---
